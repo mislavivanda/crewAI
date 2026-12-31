@@ -1,0 +1,31 @@
+docs/edge/ar/tools/ai-ml/daytona.mdx
+  s_9d27cd83aa1188::t_59051a7d0ea258 121-122,276-277
+docs/edge/en/tools/ai-ml/daytona.mdx
+  s_9d27cd83aa1188::t_98c93a7c04430e 121-122,276-277
+docs/edge/ko/tools/ai-ml/daytona.mdx
+  s_9d27cd83aa1188::t_7425d73a39ebbc 121-122,276-277
+docs/edge/pt-BR/tools/ai-ml/daytona.mdx
+  s_9d27cd83aa1188::t_8fe3c3b8c44e15 121-122,276-277
+lib/crewai-tools/src/crewai_tools/tools/daytona_sandbox_tool/README.md
+  s_9d27cd83aa1188::t_bd149916b989d1 97-98,154-155
+lib/crewai-tools/src/crewai_tools/tools/daytona_sandbox_tool/daytona_base_tool.py
+  s_9d27cd83aa1188::t_c2575e30f37798 45-46
+lib/crewai-tools/tests/tools/test_daytona_sandbox_tool.py
+  s_9d27cd83aa1188::t_ae3793138f5dea 168,177
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "5aa35cd144586d8b3d37468bd6db5140225b04db",
+  "prompts": {},
+  "sessions": {
+    "s_9d27cd83aa1188": {
+      "agent_id": {
+        "tool": "opencode",
+        "id": "ses_d3318db8fffef0POp9LKOfNPvq",
+        "model": "claude-opus-5-6"
+      },
+      "human_author": "Mislav Ivanda <mislavivanda454@gmail.com>"
+    }
+  }
+}
