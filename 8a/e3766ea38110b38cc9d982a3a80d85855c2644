@@ -1,0 +1,74 @@
+lib/crewai-tools/src/crewai_tools/tools/daytona_sandbox_tool/daytona_base_tool.py
+  s_9d27cd83aa1188::t_3047b1bcc36145 4-7,9,12-14,17-23,28-40,43-44,47-76,86-87,90-93,96-97,108-112,117-120,142-143,148-152,170-171,175,177-183,185,187-193,195-199,201-233,235-310,312-313,315,319-324,326-348,350-357,359-365,367-382,391
+  s_9d27cd83aa1188::t_bbb047f2b8110a 383-385,392,414
+  s_d8703d4e7d7af9::t_61cf89836a3fdd 41-42
+  s_9d27cd83aa1188::t_c2575e30f37798 45-46
+docs/edge/ar/tools/ai-ml/daytona.mdx
+  s_9d27cd83aa1188::t_ea10ff167226c0 3,12,20-21,38,47-48,52-56,67,102-103,106,114,116,123-140,182-183,185-187,216-217,220-221,230,237-241,248,267-275,278-282
+  s_9d27cd83aa1188::t_11a0ae1a78389d 36-37
+  s_9d27cd83aa1188::t_59051a7d0ea258 121-122,276-277
+docs/edge/en/tools/ai-ml/daytona.mdx
+  s_9d27cd83aa1188::t_d3db790837308f 3,12,20-21,38,47-48,52-56,67,102-103,106,114,116,123-140,182-183,185-187,216-217,220-221,230,237-241,248,267-275,278-282
+  s_9d27cd83aa1188::t_ebc6729cc1e677 36-37
+  s_9d27cd83aa1188::t_98c93a7c04430e 121-122,276-277
+docs/edge/ko/tools/ai-ml/daytona.mdx
+  s_9d27cd83aa1188::t_9259dc745d8356 3,12,20-21,38,47-48,52-56,67,102-103,106,114,116,123-140,182-183,185-187,216-217,220-221,230,237-241,248,267-275,278-282
+  s_9d27cd83aa1188::t_ff947de108d248 36-37
+  s_9d27cd83aa1188::t_7425d73a39ebbc 121-122,276-277
+docs/edge/pt-BR/tools/ai-ml/daytona.mdx
+  s_9d27cd83aa1188::t_c0f69bf8bd69bc 3,12,20-21,38,47-48,52-56,67,102-103,106,114,116,123-140,182-183,185-187,216-217,220-221,230,237-241,248,267-275,278-282
+  s_9d27cd83aa1188::t_bf47229347209d 36-37
+  s_9d27cd83aa1188::t_8fe3c3b8c44e15 121-122,276-277
+lib/crewai-tools/pyproject.toml
+  s_9d27cd83aa1188::t_a0cb0544327213 202
+lib/crewai-tools/src/crewai_tools/tools/daytona_sandbox_tool/README.md
+  s_9d27cd83aa1188::t_e9d1889bd37fff 3,7-8,11-12,29,38,43-47,64-66,68-69,80-81,84,90,92,99-116,123,127-131,135,145-153,156-160
+  s_9d27cd83aa1188::t_a9cda2bf2b2691 27-28
+  s_9d27cd83aa1188::t_bd149916b989d1 97-98,154-155
+lib/crewai-tools/src/crewai_tools/tools/daytona_sandbox_tool/daytona_exec_tool.py
+  s_9d27cd83aa1188::t_437441309eafdd 8-12,27-30,45,53
+lib/crewai-tools/src/crewai_tools/tools/daytona_sandbox_tool/daytona_file_tool.py
+  s_59633cc1d7f1c1::t_292dd1196cf93f 8,13-20,189,207-214,234,240,253,278-279,297,300-301,305,313,317-319,323,325,333-334,337,339,350,353-355,358-365,368-370,372,374,379-380,384-386,390,404,409,418-419,424,435
+lib/crewai-tools/src/crewai_tools/tools/daytona_sandbox_tool/daytona_python_tool.py
+  s_9d27cd83aa1188::t_7c76b0103a30c3 8-12,22,26,30-33,43-45,49,57-63
+lib/crewai-tools/tests/tools/test_daytona_sandbox_tool.py
+  s_59633cc1d7f1c1::t_a6a4a411bba3d0 1-167,169-176,178-584,614-765
+  s_59633cc1d7f1c1::t_751e60630edca4 585-613
+  s_9d27cd83aa1188::t_ae3793138f5dea 168,177
+lib/crewai-tools/tool.specs.json
+  s_59633cc1d7f1c1::t_73bcff5380805a 8122,8137,8161-8162,8175,8234,8334,8349,8373-8374,8387,8563,8651,8666,8690-8691,8704,8732,8753,8766
+uv.lock
+  s_9d27cd83aa1188::t_6154b92ca44e22 2123,2416,2419,2424,2426,2428
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "8ae3766ea38110b38cc9d982a3a80d85855c2644",
+  "prompts": {},
+  "sessions": {
+    "s_59633cc1d7f1c1": {
+      "agent_id": {
+        "tool": "opencode",
+        "id": "ses_d333e8553ffeCGxmvpHWHlpDA6",
+        "model": "claude-opus-5-6"
+      },
+      "human_author": "Mislav Ivanda <mislavivanda454@gmail.com>"
+    },
+    "s_9d27cd83aa1188": {
+      "agent_id": {
+        "tool": "opencode",
+        "id": "ses_d3318db8fffef0POp9LKOfNPvq",
+        "model": "claude-opus-5-6"
+      },
+      "human_author": "Mislav Ivanda <mislavivanda454@gmail.com>"
+    },
+    "s_d8703d4e7d7af9": {
+      "agent_id": {
+        "tool": "opencode",
+        "id": "ses_d32ea18acffeJxePXdISFIpXY0",
+        "model": "claude-opus-5-6"
+      },
+      "human_author": "Mislav Ivanda <mislavivanda454@gmail.com>"
+    }
+  }
+}
