@@ -1,0 +1,52 @@
+lib/crewai-tools/src/crewai_tools/tools/daytona_sandbox_tool/daytona_base_tool.py
+  s_9d27cd83aa1188::t_3047b1bcc36145 4-7,9,12-14,17-23,28-75,85-86,89-92,95-96,107-111,116-119,141-142,147-151,169-170,174,176-182,184,186-192,194-198,200-232,234-309,311-312,314,318-323,325-347,349-356,358-364,366-381,390
+  s_9d27cd83aa1188::t_bbb047f2b8110a 382-384,391,413
+docs/edge/ar/tools/ai-ml/daytona.mdx
+  s_9d27cd83aa1188::t_ea10ff167226c0 3,12,20-21,36,45-46,50-54,65,100-101,104,112,114,119-136,178-179,181-183,212-213,216-217,226,233-237,244,263-277
+docs/edge/en/tools/ai-ml/daytona.mdx
+  s_9d27cd83aa1188::t_d3db790837308f 3,12,20-21,36,45-46,50-54,65,100-101,104,112,114,119-136,178-179,181-183,212-213,216-217,226,233-237,244,263-277
+docs/edge/ko/tools/ai-ml/daytona.mdx
+  s_9d27cd83aa1188::t_9259dc745d8356 3,12,20-21,36,45-46,50-54,65,100-101,104,112,114,119-136,178-179,181-183,212-213,216-217,226,233-237,244,263-277
+docs/edge/pt-BR/tools/ai-ml/daytona.mdx
+  s_9d27cd83aa1188::t_c0f69bf8bd69bc 3,12,20-21,36,45-46,50-54,65,100-101,104,112,114,119-136,178-179,181-183,212-213,216-217,226,233-237,244,263-277
+lib/crewai-tools/pyproject.toml
+  s_9d27cd83aa1188::t_a0cb0544327213 202
+lib/crewai-tools/src/crewai_tools/tools/daytona_sandbox_tool/README.md
+  s_9d27cd83aa1188::t_e9d1889bd37fff 3,7-8,11-12,27,36,41-45,62-64,66-67,78-79,82,88,90,95-112,119,123-127,131,141-155
+lib/crewai-tools/src/crewai_tools/tools/daytona_sandbox_tool/daytona_exec_tool.py
+  s_9d27cd83aa1188::t_437441309eafdd 8-12,27-30,45,53
+lib/crewai-tools/src/crewai_tools/tools/daytona_sandbox_tool/daytona_file_tool.py
+  s_59633cc1d7f1c1::t_292dd1196cf93f 8,13-20,245,263-270,290,296,309,334-335,353,356-357,361,369,373-375,379,381,389-390,393,395,406,409-411,414-421,424-426,428,430,435-436,440-442,446,460,465,474-475,480,491
+lib/crewai-tools/src/crewai_tools/tools/daytona_sandbox_tool/daytona_python_tool.py
+  s_9d27cd83aa1188::t_7c76b0103a30c3 8-12,22,26,30-33,43-45,49,57-63
+lib/crewai-tools/tests/tools/test_daytona_sandbox_tool.py
+  s_59633cc1d7f1c1::t_a6a4a411bba3d0 1-736
+lib/crewai-tools/tool.specs.json
+  s_59633cc1d7f1c1::t_73bcff5380805a 8122,8137,8161-8162,8175,8234,8334,8349,8373-8374,8387,8681,8769,8784,8808-8809,8822,8850,8871,8884
+uv.lock
+  s_9d27cd83aa1188::t_6154b92ca44e22 2123,2416,2419,2424,2426,2428
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "add79aff5b26be7408a0fed9927bfd6c8cbca17d",
+  "prompts": {},
+  "sessions": {
+    "s_59633cc1d7f1c1": {
+      "agent_id": {
+        "tool": "opencode",
+        "id": "ses_d333e8553ffeCGxmvpHWHlpDA6",
+        "model": "claude-opus-5-6"
+      },
+      "human_author": "Mislav Ivanda <mislavivanda454@gmail.com>"
+    },
+    "s_9d27cd83aa1188": {
+      "agent_id": {
+        "tool": "opencode",
+        "id": "ses_d3318db8fffef0POp9LKOfNPvq",
+        "model": "claude-opus-5-6"
+      },
+      "human_author": "Mislav Ivanda <mislavivanda454@gmail.com>"
+    }
+  }
+}
