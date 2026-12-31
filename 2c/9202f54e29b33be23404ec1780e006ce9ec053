@@ -1,0 +1,19 @@
+lib/crewai-tools/tests/tools/test_daytona_sandbox_tool.py
+  s_59633cc1d7f1c1::t_751e60630edca4 585-613
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "2c9202f54e29b33be23404ec1780e006ce9ec053",
+  "prompts": {},
+  "sessions": {
+    "s_59633cc1d7f1c1": {
+      "agent_id": {
+        "tool": "opencode",
+        "id": "ses_d333e8553ffeCGxmvpHWHlpDA6",
+        "model": "claude-opus-5-6"
+      },
+      "human_author": "Mislav Ivanda <mislavivanda454@gmail.com>"
+    }
+  }
+}
