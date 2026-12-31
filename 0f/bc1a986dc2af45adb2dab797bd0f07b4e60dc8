@@ -1,0 +1,29 @@
+docs/edge/ar/tools/ai-ml/daytona.mdx
+  s_9d27cd83aa1188::t_333a33ac8fd3be 275
+docs/edge/en/tools/ai-ml/daytona.mdx
+  s_9d27cd83aa1188::t_3a9bc2a54f543f 275
+docs/edge/ko/tools/ai-ml/daytona.mdx
+  s_9d27cd83aa1188::t_7724cb4d900890 275
+docs/edge/pt-BR/tools/ai-ml/daytona.mdx
+  s_9d27cd83aa1188::t_494740b718a547 275
+lib/crewai-tools/src/crewai_tools/tools/daytona_sandbox_tool/README.md
+  s_9d27cd83aa1188::t_3d4d264ec1297b 153
+lib/crewai-tools/src/crewai_tools/tools/daytona_sandbox_tool/daytona_base_tool.py
+  s_9d27cd83aa1188::t_64bd5df7c1375c 42-43
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "0fbc1a986dc2af45adb2dab797bd0f07b4e60dc8",
+  "prompts": {},
+  "sessions": {
+    "s_9d27cd83aa1188": {
+      "agent_id": {
+        "tool": "opencode",
+        "id": "ses_d3318db8fffef0POp9LKOfNPvq",
+        "model": "claude-opus-5-6"
+      },
+      "human_author": "Mislav Ivanda <mislavivanda454@gmail.com>"
+    }
+  }
+}
